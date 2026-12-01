@@ -3,11 +3,18 @@
 
 Writes the one shameless sentence a housecat says after knocking a full
 cup of coffee onto a keyboard to /output/entry.txt.
+
+Output contract: writes exactly one line to /output/entry.txt (or
+$MAKEFUN_OUTPUT_DIR/entry.txt), 1-200 UTF-8 chars, a single sentence in
+the housecat's unrepentant voice -- sorry in form, defiant in substance.
 """
 
 from pathlib import Path
 import os
 
+# Joke structure: "Sorry, but" opens as an apology and instantly undercuts
+# it; the sunbeam is the cat's territory logic (coffee blocked it), and
+# "types in espresso" lands the punchline in the final words.
 ENTRY = "Sorry, but your coffee was blocking my sunbeam, so I gave your keyboard a drink, and now it types in espresso."
 
 
